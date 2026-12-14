@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "Please cite this software when using the replication code."
+type: software
+title: "AShare PIT: Financial disclosure timing and data revisions in Chinese equities"
+authors:
+  - family-names: "Tang"
+    given-names: "Jiahan"
+    affiliation: "School of Computer Science, Beijing Information Science and Technology University"
+    orcid: "https://orcid.org/0009-0007-1300-4958"
+version: "2.0.1"
+license: MIT
+keywords:
+  - point-in-time data
+  - asset pricing
+  - financial disclosure
